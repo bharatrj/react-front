@@ -1,0 +1,18 @@
+project have many options at every stage of development
+    1. chose store
+        zustand
+        thunk
+        saga
+            1. change in webpack file
+            2. change in app js file
+                toolkit is not a fuction where saga store is a fuction so be careful when you change it
+            2. change in component file
+                toolkit doesn't have action file where saga have separate action file
+    2. choose operation file
+        restapi
+        localstorage
+    3. choose list view
+        table
+        card list
+    4. choose login page from 1-3
+    5. choose register page from 1-3
